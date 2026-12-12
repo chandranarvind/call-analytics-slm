@@ -1,0 +1,2 @@
+run,model,training_target,json_valid,avg_8_fields,intent,intent_macro_f1,sentiment_start,sentiment_end,resolved,greeting,verification,empathy,compliance_disclosure,sec_per_call,train_min
+Majority,constant predictor,most frequent training value per field,1.00,0.68,0.18,0.031,0.58,0.61,0.82,0.87,0.75,0.75,0.88,,

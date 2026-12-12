@@ -1,0 +1,5 @@
+run,model,training_target,json_valid,avg_8_fields,intent,intent_macro_f1,sentiment_start,sentiment_end,resolved,greeting,verification,empathy,compliance_disclosure,sec_per_call,train_min
+Floor,Qwen3-1.7B,none (untrained),,0.40,0.61,0.595,0.62,0.46,0.48,0.00,0.47,0.44,0.12,0.91,
+A,Qwen3-1.7B,Haiku labels,1.00,0.901,0.89,0.87,0.86,0.91,0.94,0.98,0.82,0.92,0.89,0.82,27
+B,Qwen3-1.7B,Haiku rationale + labels,,0.879,0.84,0.779,0.82,0.92,0.93,0.98,0.77,0.90,0.87,2.22,31
+C,Qwen3-4B,Haiku labels,,0.891,0.90,0.878,0.84,0.91,0.93,0.99,0.79,0.87,0.90,1.69,63
