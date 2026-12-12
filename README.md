@@ -1,5 +1,17 @@
 # Support-Call Analytics with a Small Private Language Model
 
+![Call analytics at a glance: average accuracy rises from 0.40 to 0.90 after fine-tuning a 1.7B model](figures/at-a-glance.svg)
+
+**In plain English:** a small AI model reads a support call and scores it on 8 fields, from customer intent to whether the compliance disclosure was given.
+
+**Why it matters**
+- **Accurate:** average accuracy rose from 0.40 untrained to 0.90 after fine-tuning, on 100 adjudicated gold calls.
+- **Ready to plug in:** 0.82 s per call with 100% valid output.
+- **Right-sized:** a 4B model scored 0.89, so the smaller model is the better choice.
+
+---
+
+
 A 1.7B-parameter model, fine-tuned for one job, reads a customer-support call transcript and returns **eight QA and analytics fields** (intent, start and end sentiment, resolution, and four agent-behaviour checks) at **0.90 average accuracy** on an adjudicated gold set, up from 0.40 untrained, at **0.82 seconds per call** on a single T4 GPU. A larger 4B model and training on the teacher's reasoning were both tested and neither beat it.
 
 ## The goal, and why

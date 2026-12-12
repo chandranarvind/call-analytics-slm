@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
+  <title id="t">Scoring every support call on 8 QA and analytics fields</title>
+  <desc id="d">A fine-tuned 1.7B model raised average accuracy from 0.40 to 0.90 across 8 fields on 100 held-out calls. Per field: intent 0.89, sentiment at start 0.86, sentiment at end 0.91, resolved 0.94, greeting 0.98, identity verification 0.82, empathy 0.92, compliance disclosure 0.89. 0.82 s per call with 100% valid output. A 4B model scored 0.89, so bigger did not help. In the gold set, 21% of fields were disputed and resolved by a judge model. Synthetic data.</desc>
+  <style>
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 30px; font-weight: 700; fill: #FFFFFF; }
+    .subtitle { font-size: 16px; fill: #AFC0DD; }
+    .cardhead { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+    .bigval { font-size: 30px; font-weight: 700; fill: #DCE4F2; }
+    .bigvalhi { font-size: 30px; font-weight: 700; fill: #34D3B4; }
+    .barlbl { font-size: 14px; fill: #DCE4F2; }
+    .barlblhi { font-size: 14px; font-weight: 700; fill: #FFFFFF; }
+    .flbl { font-size: 14px; fill: #DCE4F2; }
+    .fval { font-size: 14px; font-weight: 700; fill: #34D3B4; }
+    .big { font-size: 28px; font-weight: 700; fill: #34D3B4; }
+    .ctext { font-size: 14px; fill: #DCE4F2; }
+    .foot { font-size: 12.5px; fill: #8FA3C7; }
+  </style>
+  <rect width="1200" height="500" fill="#0B1A33"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#34D3B4"/>
+
+  <text class="title" x="40" y="58">Scoring every support call on 8 QA and analytics fields</text>
+  <text class="subtitle" x="40" y="88">One 1.7B model reads the transcript and returns all 8 fields as structured output</text>
+
+  <!-- before / after card -->
+  <rect x="40" y="112" width="300" height="350" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+  <text class="cardhead" x="62" y="144">Average accuracy, 8 fields</text>
+  <!-- baseline y=410, 1.0 = 220px -->
+  <line x1="62" y1="410" x2="318" y2="410" stroke="#24406B" stroke-width="1.5"/>
+  <line x1="62" y1="190" x2="318" y2="190" stroke="#24406B" stroke-width="1" stroke-dasharray="3 4"/>
+  <text class="foot" x="318" y="183" text-anchor="end">1.00</text>
+  <rect x="90" y="322" width="76" height="88" rx="4" fill="#46597E"/>
+  <text class="bigval" x="128" y="310" text-anchor="middle">0.40</text>
+  <text class="barlbl" x="128" y="432" text-anchor="middle">Untrained</text>
+  <rect x="214" y="212" width="76" height="198" rx="4" fill="#34D3B4"/>
+  <text class="bigvalhi" x="252" y="202" text-anchor="middle" dy="0">0.90</text>
+  <text class="barlblhi" x="252" y="432" text-anchor="middle">Fine-tuned</text>
+  <path d="M170 300 Q 190 250 204 240" fill="none" stroke="#AFC0DD" stroke-width="2"/>
+  <path d="M196 236 L206 238 L201 247 Z" fill="#AFC0DD"/>
+
+  <!-- per-field card -->
+  <rect x="356" y="112" width="436" height="350" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+  <text class="cardhead" x="378" y="144">Accuracy by field (fine-tuned)</text>
+  <!-- bars: x0=560, 1.0 = 180px; track shows full scale -->
+  <g fill="#1C3560">
+    <rect x="560" y="164" width="180" height="18" rx="3"/>
+    <rect x="560" y="200" width="180" height="18" rx="3"/>
+    <rect x="560" y="236" width="180" height="18" rx="3"/>
+    <rect x="560" y="272" width="180" height="18" rx="3"/>
+    <rect x="560" y="308" width="180" height="18" rx="3"/>
+    <rect x="560" y="344" width="180" height="18" rx="3"/>
+    <rect x="560" y="380" width="180" height="18" rx="3"/>
+    <rect x="560" y="416" width="180" height="18" rx="3"/>
+  </g>
+  <g fill="#34D3B4">
+    <rect x="560" y="164" width="160.2" height="18" rx="3"/>
+    <rect x="560" y="200" width="154.8" height="18" rx="3"/>
+    <rect x="560" y="236" width="163.8" height="18" rx="3"/>
+    <rect x="560" y="272" width="169.2" height="18" rx="3"/>
+    <rect x="560" y="308" width="176.4" height="18" rx="3"/>
+    <rect x="560" y="344" width="147.6" height="18" rx="3"/>
+    <rect x="560" y="380" width="165.6" height="18" rx="3"/>
+    <rect x="560" y="416" width="160.2" height="18" rx="3"/>
+  </g>
+  <g class="flbl">
+    <text x="378" y="178">Intent</text>
+    <text x="378" y="214">Sentiment at start</text>
+    <text x="378" y="250">Sentiment at end</text>
+    <text x="378" y="286">Resolved</text>
+    <text x="378" y="322">Greeting</text>
+    <text x="378" y="358">Identity verification</text>
+    <text x="378" y="394">Empathy</text>
+    <text x="378" y="430">Compliance disclosure</text>
+  </g>
+  <g class="fval">
+    <text x="748" y="178">0.89</text>
+    <text x="748" y="214">0.86</text>
+    <text x="748" y="250">0.91</text>
+    <text x="748" y="286">0.94</text>
+    <text x="748" y="322">0.98</text>
+    <text x="748" y="358">0.82</text>
+    <text x="748" y="394">0.92</text>
+    <text x="748" y="430">0.89</text>
+  </g>
+
+  <!-- callouts -->
+  <rect x="812" y="112" width="348" height="106" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+  <text class="big" x="834" y="150">0.82 s</text>
+  <text class="ctext" x="834" y="176">per call, with 100% valid output</text>
+  <text class="ctext" x="834" y="197">(valid JSON on all 100 test calls)</text>
+
+  <rect x="812" y="234" width="348" height="106" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+  <text class="big" x="834" y="272">0.89</text>
+  <text class="ctext" x="834" y="298">Bigger did not help: a 4B model</text>
+  <text class="ctext" x="834" y="319">scored 0.89 vs 0.90 for the 1.7B</text>
+
+  <rect x="812" y="356" width="348" height="106" rx="14" fill="#12264A" stroke="#1F3A66" stroke-width="1.5"/>
+  <text class="big" x="834" y="394">21%</text>
+  <text class="ctext" x="834" y="420">of gold-set fields disputed by two label</text>
+  <text class="ctext" x="834" y="441">sources, resolved by a judge model</text>
+
+  <text class="foot" x="40" y="486">Synthetic data; 100 held-out calls with adjudicated labels. Independent project.</text>
+</svg>

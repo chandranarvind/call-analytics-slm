@@ -25,6 +25,12 @@ configs:
     path: test.jsonl
 ---
 
+![Call analytics at a glance](https://raw.githubusercontent.com/chandranarvind/call-analytics-slm/main/figures/at-a-glance.svg)
+
+**1,500 synthetic support calls for training and testing call scoring without real customer data, with a 100-call gold set where the 21% of fields disputed between two label sources were resolved by a judge model.**
+
+---
+
 # Synthetic Support Calls: 8-field call analytics
 
 1,500 **synthetic** customer-support call transcripts (about 515 words each), each labelled with 8 analytics fields: intent, sentiment at the start and end of the call, whether the issue was resolved, and four agent QA checks. The 100-call test set carries adjudicated gold labels. The dataset trains and evaluates [`chandranarvind/qwen3-1.7b-call-analyst`](https://huggingface.co/chandranarvind/qwen3-1.7b-call-analyst), which reaches 0.90 average accuracy across the 8 fields on the test split.

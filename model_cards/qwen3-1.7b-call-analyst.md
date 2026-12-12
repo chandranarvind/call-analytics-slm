@@ -19,6 +19,12 @@ tags:
 - qwen3
 ---
 
+![Call analytics at a glance](https://raw.githubusercontent.com/chandranarvind/call-analytics-slm/main/figures/at-a-glance.svg)
+
+**Scores a support call on 8 fields, including intent, sentiment, resolution and compliance disclosure. Average accuracy rises from 0.40 untrained to 0.90 after fine-tuning, at 0.82 s per call with 100% valid output.**
+
+---
+
 # Qwen3-1.7B call analyst
 
 A LoRA adapter for Qwen3-1.7B that reads a customer-support call transcript and returns 8 analytics fields as JSON in a single pass. Fine-tuning on LLM-generated labels took the average accuracy across the 8 fields from **0.40 to 0.90** on 100 adjudicated test calls, at 0.82 s per call on a T4, with 100% valid JSON.
